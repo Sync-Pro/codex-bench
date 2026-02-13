@@ -1,0 +1,5 @@
+[
+  {"model":"ChatGPT-Web","aggregate_score":82.4,"latency_ms":1320},
+  {"model":"Claude-Web","aggregate_score":80.8,"latency_ms":1490},
+  {"model":"Gemini-Web","aggregate_score":78.9,"latency_ms":1180}
+]
