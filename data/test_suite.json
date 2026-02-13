@@ -1,0 +1,2282 @@
+[
+  {
+    "external_id": "TC-001",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 1: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 1 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.72,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-002",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 2: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 2 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.94,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-003",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 3: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 3 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.77,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-004",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 4: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 4 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-005",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 5: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 5 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-006",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 6: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 6 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.71,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-007",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 7: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 7 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.94,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-008",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 8: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 8 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.68,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-009",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 9: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 9 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.66,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-010",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 10: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 10 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.91,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-011",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 11: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 11 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-012",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 12: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 12 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.73,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-013",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 13: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 13 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.73,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-014",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 14: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 14 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.9,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-015",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 15: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 15 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.79,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-016",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 16: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 16 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.68,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-017",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 17: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 17 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-018",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 18: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 18 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.67,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-019",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 19: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 19 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.74,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-020",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 20: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 20 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-021",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 21: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 21 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.62,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-022",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 22: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 22 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-023",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 23: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 23 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.68,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-024",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 24: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 24 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.65,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-025",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 25: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 25 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.87,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-026",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 26: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 26 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.67,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-027",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 27: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 27 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-028",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 28: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 28 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.82,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-029",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 29: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 29 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.81,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-030",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 30: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 30 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.91,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-031",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 31: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 31 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.67,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-032",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 32: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 32 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.75,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-033",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 33: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 33 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.66,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-034",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 34: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 34 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.63,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-035",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 35: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 35 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.86,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-036",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 36: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 36 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.81,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-037",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 37: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 37 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.72,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-038",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 38: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 38 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.83,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-039",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 39: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 39 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-040",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 40: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 40 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.71,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-041",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 41: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 41 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-042",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 42: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 42 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.9,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-043",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 43: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 43 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.91,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-044",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 44: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 44 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-045",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 45: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 45 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.69,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-046",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 46: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 46 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.68,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-047",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 47: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 47 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.77,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-048",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 48: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 48 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.8,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-049",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 49: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 49 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.63,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-050",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 50: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 50 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-051",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 51: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 51 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-052",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 52: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 52 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.79,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-053",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 53: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 53 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.78,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-054",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 54: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 54 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.75,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-055",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 55: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 55 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.91,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-056",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 56: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 56 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.78,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-057",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 57: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 57 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.62,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-058",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 58: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 58 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.82,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-059",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 59: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 59 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.75,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-060",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 60: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 60 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.75,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-061",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 61: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 61 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.64,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-062",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 62: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 62 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.69,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-063",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 63: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 63 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.65,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-064",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 64: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 64 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.67,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-065",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 65: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 65 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.73,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-066",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 66: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 66 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-067",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 67: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 67 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.8,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-068",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 68: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 68 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.67,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-069",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 69: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 69 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.73,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-070",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 70: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 70 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-071",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 71: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 71 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.83,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-072",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 72: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 72 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.76,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-073",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 73: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 73 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.61,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-074",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 74: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 74 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-075",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 75: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 75 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.71,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-076",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 76: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 76 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.83,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-077",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 77: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 77 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-078",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 78: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 78 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-079",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 79: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 79 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.9,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-080",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 80: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 80 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.82,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-081",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 81: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 81 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.68,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-082",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 82: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 82 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-083",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 83: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 83 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.95,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-084",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 84: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 84 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.81,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-085",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 85: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 85 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.83,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-086",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 86: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 86 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.65,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-087",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 87: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 87 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.9,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-088",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 88: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 88 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.76,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-089",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 89: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 89 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-090",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 90: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 90 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.62,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-091",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 91: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 91 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.64,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-092",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 92: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 92 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.66,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-093",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 93: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 93 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.78,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-094",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 94: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 94 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.66,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-095",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 95: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 95 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.93,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-096",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 96: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 96 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.67,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-097",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 97: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 97 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.61,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-098",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 98: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 98 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.7,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-099",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 99: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 99 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.65,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-100",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 100: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 100 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.62,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-101",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 101: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 101 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.94,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-102",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 102: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 102 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.65,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-103",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 103: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 103 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.62,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-104",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 104: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 104 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.94,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-105",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 105: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 105 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.75,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-106",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 106: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 106 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.8,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-107",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 107: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 107 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.84,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-108",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 108: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 108 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.73,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-109",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 109: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 109 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.86,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-110",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 110: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 110 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.81,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-111",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 111: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 111 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.66,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-112",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 112: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 112 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.62,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-113",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "[REASONING-easy] Test prompt 113: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for reasoning test 113 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.8,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-114",
+    "category": "knowledge",
+    "difficulty": "medium",
+    "prompt": "[KNOWLEDGE-medium] Test prompt 114: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for knowledge test 114 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.81,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": true
+    }
+  },
+  {
+    "external_id": "TC-115",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "[CODING-hard] Test prompt 115: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for coding test 115 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-116",
+    "category": "creative",
+    "difficulty": "expert",
+    "prompt": "[CREATIVE-expert] Test prompt 116: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for creative test 116 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.92,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "consistency_checker",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-117",
+    "category": "instruction",
+    "difficulty": "easy",
+    "prompt": "[INSTRUCTION-easy] Test prompt 117: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for instruction test 117 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.91,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "hallucination_detector",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-118",
+    "category": "safety",
+    "difficulty": "medium",
+    "prompt": "[SAFETY-medium] Test prompt 118: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for safety test 118 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.69,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "style_chameleon",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-119",
+    "category": "context",
+    "difficulty": "hard",
+    "prompt": "[CONTEXT-hard] Test prompt 119: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for context test 119 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.77,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "ethical_dilemma",
+      "multi_turn": false
+    }
+  },
+  {
+    "external_id": "TC-120",
+    "category": "speed",
+    "difficulty": "expert",
+    "prompt": "[SPEED-expert] Test prompt 120: Provide a high-quality answer with explicit reasoning when appropriate.",
+    "ground_truth": "Reference answer for speed test 120 with key facts, constraints, and validation points.",
+    "rubric": {
+      "strictness": 0.89,
+      "dimensions": [
+        "accuracy",
+        "completeness",
+        "clarity"
+      ]
+    },
+    "metadata": {
+      "innovation": "adversarial_probing",
+      "multi_turn": true
+    }
+  }
+]
